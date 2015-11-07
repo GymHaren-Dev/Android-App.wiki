@@ -6,6 +6,7 @@ Für Android Geräte:
 Gehen Sie auf https://github.com/GymHaren-Dev/Android-App/blob/master/app/app-release.apk und klicken Sie auf view raw. Dann aktzeptieren Sie den Download und installieren Sie die App und ignorien Sie die Warnung, dass die App nicht vertrauenswürdig ist.
 Wenn Sie gefragt werden, ob Sie push-Nachrichten akzeptiern, müssen Sie sich entscheiden, ob Sie diese empfangen wollen, um Information über die App und das Gymnasium Haren zu empfangen, oder nicht.
 Zum ausfahren des Menüs müssen Sie nach rechts wischen und zum verdecken nach links.
+
 Die Menüpunkte:
 1.Vetretungsplan:
 Sie werden bei älteren Versionen zu http://www.nibis.ni.schule.de/~gymharen/verwaltung/vertretungsplan/Schueler/subst_001.htm und bei der neusten Version zu http://nibis.ni.schule.de/~gymharen/verwaltung/vertretungsplan/Schueler/f2/subst_001.htm weitergeleitet. Hier können Sie den Vertretunsplan des Gymnasium Harens einsehen.
