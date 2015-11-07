@@ -8,6 +8,7 @@ Wenn Sie gefragt werden, ob Sie push-Nachrichten akzeptiern, müssen Sie sich en
 Zum ausfahren des Menüs müssen Sie nach rechts wischen und zum verdecken nach links.
 
 Die Menüpunkte:
+
 1.Vetretungsplan:
 Sie werden bei älteren Versionen zu http://www.nibis.ni.schule.de/~gymharen/verwaltung/vertretungsplan/Schueler/subst_001.htm und bei der neusten Version zu http://nibis.ni.schule.de/~gymharen/verwaltung/vertretungsplan/Schueler/f2/subst_001.htm weitergeleitet. Hier können Sie den Vertretunsplan des Gymnasium Harens einsehen.
 Geplant: Es ist geplant, dass der Bentuzer automatisch benarichtet wird, wenn seine Klasse im Vertretungsplan erwähnt wird.
