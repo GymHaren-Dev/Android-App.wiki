@@ -1,22 +1,28 @@
 # Willkommen zur Wiki der Android-App!
-Die Gymnasium Haren App ist eine App für Schüler und Lehrer des Gymnasium Harens. Sie wird vom Gymnasium Haren App Team entwickelt. Die Entwicklung erfolgt im Auftrag des Gymnasium Harens.
-Installation:
-Die Installation erfolgt über apk.
-Für Android Geräte:
-Gehen Sie auf https://github.com/GymHaren-Dev/Android-App/blob/master/app/app-release.apk und klicken Sie auf view raw. Dann aktzeptieren Sie den Download und installieren Sie die App und ignorien Sie die Warnung, dass die App nicht vertrauenswürdig ist.
-Wenn Sie gefragt werden, ob Sie push-Nachrichten akzeptiern, müssen Sie sich entscheiden, ob Sie diese empfangen wollen, um Information über die App und das Gymnasium Haren zu empfangen, oder nicht.
+Die Gymnasium Haren App ist eine App für Schüler, Eltern und Lehrer des Gymnasium Harens. Sie wird vom Gymnasium Haren App Team entwickelt. Die Entwicklung erfolgt im Auftrag des Gymnasium Harens.
+
+## Installation:
+Die Installation erfolgt über eine ".apk"-Datei.
+### Für Android Geräte:
+Gehen Sie auf https://github.com/GymHaren-Dev/Android-App/blob/master/app/app-release.apk und klicken Sie auf "view raw". Dann aktzeptieren Sie den Download und installieren die App. Ignorien Sie die Warnung, dass die App nicht vertrauenswürdig ist.
+
+## Bedinung:
+Wenn Sie gefragt werden, ob Sie den Empfang von push-Nachrichten akzeptiern, müssen Sie sich entscheiden, ob Sie diese empfangen wollen, um Information über die App und das Gymnasium Haren zu empfangen, oder nicht.
 Zum ausfahren des Menüs müssen Sie nach rechts wischen und zum verdecken nach links.
 
 ## Die Menüpunkte:
 
 ### 1. Vetretungsplan:
-Sie werden bei vertikaler Bildschirmausrichtung zu http://www.nibis.ni.schule.de/~gymharen/verwaltung/vertretungsplan/Schueler/subst_001.htm und bei horizontaler Bildschirmausrichtung zu http://nibis.ni.schule.de/~gymharen/verwaltung/vertretungsplan/Schueler/f2/subst_001.htm weitergeleitet. Hier können Sie den Vertretunsplan des Gymnasium Harens einsehen.
-Geplant: Es ist geplant, dass der Bentuzer automatisch benarichtet wird, wenn seine Klasse im Vertretungsplan erwähnt wird.
-Trivial: Hier liegt ein Rechtschreibfehler vor. Es müsste eigentlich Vertretungsplan heißen, aber es steht Vertretungsplan.
+Sie werden bei vertikaler Bildschirmausrichtung zu http://www.nibis.ni.schule.de/~gymharen/verwaltung/vertretungsplan/Schueler/subst_001.htm und bei horizontaler Bildschirmausrichtung zu http://nibis.ni.schule.de/~gymharen/verwaltung/vertretungsplan/Schueler/f2/subst_001.htm weitergeleitet Hier können Sie den Vertretungsplan des Gymnasium Harens einsehen.
+#### Geplant:
+Es ist geplant, dass der Bentuzer automatisch benarichtigt wird, wenn seine Klasse im Vertretungsplan erwähnt wird.
+#### Trivial:
+Hier liegt ein Rechtschreibfehler vor. Es müsste eigentlich Vertretungsplan heißen, aber es steht Vertretungsplan.Wenn sie die Bildschirmausrichtung ändern, müssen Sie noch einmal auf Vertretungsplan im Menü drücken, damit die Seite aktualisiert wird.
 
 ### 2. Stundenplan:
 Sie werden zu http://nibis.ni.schule.de/~gymharen/verwaltung/stundenplan/Klassenplan/default.htm weitergeleitet. Hier können Sie die Stundepläne des Gymnasium Harens einsehen.
-Geplant: Es ist geplant, dass der Stundenplan des Benutzers automatisch verogewählt wird, wenn man ihn aufruft. Außerdem ist es geplant, dass man den Stundenplan auch offline ansehen kann.
+#### Geplant:
+Es ist geplant, dass der Stundenplan des Benutzers automatisch ausgewählt wird, wenn man ihn aufruft. Außerdem ist es geplant, dass man den Stundenplan auch offline ansehen kann.
 
 ### 3. Schulausfälle:
 Sie werden zu http://www.vmz-niedersachsen.de/aktuell/schulausfall.php weitergeleitet. Hier können Sie die Schulausfälle in Niedersachen anschauen.
@@ -37,16 +43,16 @@ Sie werden zu http://www.nibis.ni.schule.de/~gymharen/Faecher/faecher-start.htm 
 Sie werden zu http://www.nibis.ni.schule.de/~gymharen/soziales_lernen/soziales_lernen.htm weitergeleitet. Hier finden sie die Grundsäulen des Sozialen Lernens.
 
 ### 9. AGs:
-Sie werden zu http://www.nibis.ni.schule.de/~gymharen/arbeitsgemeinschaften/arbeitsgemeinschaften.htm weitergeleitet. Hier finden Sie die verschiedenen Ags des Gymnasium Harens.
+Sie werden zu http://www.nibis.ni.schule.de/~gymharen/arbeitsgemeinschaften/arbeitsgemeinschaften.htm weitergeleitet. Hier finden Sie die verschiedenen AGs des Gymnasium Harens.
 
 ### 10. Schüler:
 Sie werden zu http://www.nibis.ni.schule.de/~gymharen/Schueler/startseite/aktuelles.htm weitergeleitet. Hier finden sie Information zu Schüler und Klassen des Gymnasium Harens.
 
 ### 11. Berufs- und Studienorientierung:
- Sie werden zu http://www.nibis.ni.schule.de/~gymharen/berufs-und_studienorientierung/start.htm weitergeleitet. Hier finden Sie Information über die Berufs- und Studiumwahl.
+Sie werden zu http://www.nibis.ni.schule.de/~gymharen/berufs-und_studienorientierung/start.htm weitergeleitet. Hier finden Sie Information über die Berufs- und Studienwahl.
 
 ### 12. Eltern:
-Sie werden zu http://www.nibis.ni.schule.de/~gymharen/Eltern/eltern.htm weitergeleitet. Hier finden Sie Information über Eltern der Schüler.
+Sie werden zu http://www.nibis.ni.schule.de/~gymharen/Eltern/eltern.htm weitergeleitet. Hier finden Sie Informationen über Eltern der Schüler.
 
 ### 13. Grundschuleltern:
 Sie werden zu http://www.nibis.ni.schule.de/~gymharen/eltern_grundschule/eltern_grundschule.htm weitergeleitet. Hier finden Sie Informationen für Eltern von Grunschulkindern.
@@ -70,6 +76,6 @@ Sie werden zu http://www.nibis.ni.schule.de/~gymharen/Links/links.htm weitergele
 Sie werden zu http://gymharen-dev.github.io/Android-App/ weitergeleitet. Hier finden Sie Informationen über diese App.
 
 ## Kontakte:
-Sie können das Gymnasium Haren App Teamm über die E-mail Addresse gymharendev@gmail.com erreichen.
+Sie können das Gymnasium Haren App Team über die E-mail Addresse gymharendev@gmail.com erreichen.
 ### Trivial:
 Lange Zeit stand unter Kontakt als E-mail Addresse gymharen-dev@gmail.com, obwohl es gymharendev@gmail.com heißen müsste.
