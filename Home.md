@@ -9,64 +9,64 @@ Zum ausfahren des Menüs müssen Sie nach rechts wischen und zum verdecken nach 
 
 ## Die Menüpunkte:
 
-### 1.Vetretungsplan:
+### 1. Vetretungsplan:
 Sie werden bei vertikaler Bildschirmausrichtung zu http://www.nibis.ni.schule.de/~gymharen/verwaltung/vertretungsplan/Schueler/subst_001.htm und bei horizontaler Bildschirmausrichtung zu http://nibis.ni.schule.de/~gymharen/verwaltung/vertretungsplan/Schueler/f2/subst_001.htm weitergeleitet. Hier können Sie den Vertretunsplan des Gymnasium Harens einsehen.
 Geplant: Es ist geplant, dass der Bentuzer automatisch benarichtet wird, wenn seine Klasse im Vertretungsplan erwähnt wird.
 Trivial: Hier liegt ein Rechtschreibfehler vor. Es müsste eigentlich Vertretungsplan heißen, aber es steht Vertretungsplan.
 
-### 2.Stundenplan:
+### 2. Stundenplan:
 Sie werden zu http://nibis.ni.schule.de/~gymharen/verwaltung/stundenplan/Klassenplan/default.htm weitergeleitet. Hier können Sie die Stundepläne des Gymnasium Harens einsehen.
 Geplant: Es ist geplant, dass der Stundenplan des Benutzers automatisch verogewählt wird, wenn man ihn aufruft. Außerdem ist es geplant, dass man den Stundenplan auch offline ansehen kann.
 
-### 3.Schulausfälle:
+### 3. Schulausfälle:
 Sie werden zu http://www.vmz-niedersachsen.de/aktuell/schulausfall.php weitergeleitet. Hier können Sie die Schulausfälle in Niedersachen anschauen.
 
-### 4.Termine:
+### 4. Termine:
 Sie werden zu http://www.nibis.ni.schule.de/~gymharen/termine/termine.htm weitergeleitet. Hier sehen Sie die Termine für die Schüler des Gymnasium Harens.
 
-### 5.Verwaltung:
+### 5. Verwaltung:
 Sie werden zu http://www.nibis.ni.schule.de/~gymharen/verwaltung/verwaltung.htm weitergeleitet. Hier sehen Sie die Verwaltung des Gymnasium Harens.
 
-### 6.Pressespielgel:
+### 6. Pressespielgel:
 Sie werden zu http://nibis.ni.schule.de/~gymharen/pressespiegel/14_15_pressespiegel weitergeleitet. Hier finden Sie den Pressespiegel des Gymnasium Harens.
 
-### 7.Fächer:
+### 7. Fächer:
 Sie werden zu http://www.nibis.ni.schule.de/~gymharen/Faecher/faecher-start.htm weitergeleitet. Hier finden Sie die Fächer des Gymnasium Harens und Informationen zu diesen.
 
-### 8.Soziales Lernen:
+### 8. Soziales Lernen:
 Sie werden zu http://www.nibis.ni.schule.de/~gymharen/soziales_lernen/soziales_lernen.htm weitergeleitet. Hier finden sie die Grundsäulen des Sozialen Lernens.
 
-### 9.AGs:
+### 9. AGs:
 Sie werden zu http://www.nibis.ni.schule.de/~gymharen/arbeitsgemeinschaften/arbeitsgemeinschaften.htm weitergeleitet. Hier finden Sie die verschiedenen Ags des Gymnasium Harens.
 
-### 10.Schüler:
+### 10. Schüler:
 Sie werden zu http://www.nibis.ni.schule.de/~gymharen/Schueler/startseite/aktuelles.htm weitergeleitet. Hier finden sie Information zu Schüler und Klassen des Gymnasium Harens.
 
-### 11.Berufs- und Studienorientierung:
+### 11. Berufs- und Studienorientierung:
  Sie werden zu http://www.nibis.ni.schule.de/~gymharen/berufs-und_studienorientierung/start.htm weitergeleitet. Hier finden Sie Information über die Berufs- und Studiumwahl.
 
-### 12.Eltern:
+### 12. Eltern:
 Sie werden zu http://www.nibis.ni.schule.de/~gymharen/Eltern/eltern.htm weitergeleitet. Hier finden Sie Information über Eltern der Schüler.
 
-### 13.Grundschuleltern:
+### 13. Grundschuleltern:
 Sie werden zu http://www.nibis.ni.schule.de/~gymharen/eltern_grundschule/eltern_grundschule.htm weitergeleitet. Hier finden Sie Informationen für Eltern von Grunschulkindern.
 
-### 14.Kollegium:
+### 14. Kollegium:
 Sie werden zu http://nibis.ni.schule.de/~gymharen/Kollegium/kollegium.htm weitergeleitet. Hier finden Sie das Kollegium des Gymnasium Harens.
 
-### 15.Partnerschulen:
+### 15. Partnerschulen:
 Sie werden zu http://www.nibis.ni.schule.de/~gymharen/partnerschulen/partnerschulen.htm weitergeleitet. Hier finden Sie Informationen über die Partnerschulen des Gymnasium Harens.
 
-### 16.Mensa:
+### 16. Mensa:
 Sie werden zu https://d.maxfile.ro/mdumuxrjup.html weitergeleitet. Hier finden sie die Mensa des gymnasium Harens und können auch dort bestellen.
 
-### 17.Förderverein:
+### 17. Förderverein:
 Sie werden zu http://www.nibis.ni.schule.de/~gymharen/foerderverein/foerderverein.htm weitergeleitet. Hier finden Sie Informationen über den Förderverein.
 
-### 18.Links:
+### 18. Links:
 Sie werden zu http://www.nibis.ni.schule.de/~gymharen/Links/links.htm weitergeleitet. Hier finden Sie verschiedene Links.
 
-### 19:Über diese App:
+### 19. Über diese App:
 Sie werden zu http://gymharen-dev.github.io/Android-App/ weitergeleitet. Hier finden Sie Informationen über diese App.
 
 ## Kontakte:
