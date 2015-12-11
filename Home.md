@@ -67,7 +67,7 @@ Sie werden zu http://www.nibis.ni.schule.de/~gymharen/partnerschulen/partnerschu
 Sie werden zu https://d.maxfile.ro/mdumuxrjup.html weitergeleitet. Hier finden sie die Mensa des gymnasium Harens und können auch dort bestellen.
 
 #### Geplant:
-es ist geplant, dass es eine Anpassung für die Mensa gibt.
+Es ist geplant, dass es eine Anpassung für die Mensa gibt.
 
 ### 17. Förderverein:
 Sie werden zu http://www.nibis.ni.schule.de/~gymharen/foerderverein/foerderverein.htm weitergeleitet. Hier finden Sie Informationen über den Förderverein.
