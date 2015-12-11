@@ -78,9 +78,11 @@ Sie werden zu http://www.nibis.ni.schule.de/~gymharen/Links/links.htm weitergele
 ### 19. Über diese App:
 Sie werden zu http://gymharen-dev.github.io/Android-App/ weitergeleitet. Hier finden Sie Informationen über diese App.
 
-## Anderes Geplantes:
-Es ist geplant, dass man zwischen einen Schüler- und Lehrer-Modus wechsel kann, und dass man das Empfangen der Push-Nachrichten ausstellen kann.
+## Push-Nachrichten:
+Wenn man den Zugang zum Benutzer des Gymnasium Harens auf der Seite pushbots.com hat, kann man Push-Nachrichten an alle Benutzer, die dies erlauben, verschicken.
 
+## Geplante Einstellungen:
+Es ist geplant, dass man in der App einstellen kann, ob man die Push-Nachrichten empfangen will. Außerdem ist es geplant, dass man zwischen einen Schüler- und Lehrermodus wechseln kann. 
 ## Kontakte:
 Sie können das Gymnasium Haren App Team über die E-mail Addresse gymharendev@gmail.com erreichen.
 Diese ist auch für das Melden von fehler und das Senden von Verbesserungsvorschläge gedacht.
