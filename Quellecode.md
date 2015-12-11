@@ -1,5 +1,6 @@
 #Quellcode der Gymnasium Haren Schul App
 Der Quellcode der Gymnasium Haren Schul App ist frei verfügbar!
+
 Zum Bearbeiten benötigt man Java und am besten auch Android Stduio Kenntnisse!
 
 ##Bearbeiten des Quellcodes
