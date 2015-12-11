@@ -22,7 +22,7 @@ Hier liegt ein Rechtschreibfehler vor. Es müsste eigentlich Vertretungsplan hei
 ### 2. Stundenplan:
 Sie werden zu http://nibis.ni.schule.de/~gymharen/verwaltung/stundenplan/Klassenplan/default.htm weitergeleitet. Hier können Sie die Stundepläne des Gymnasium Harens einsehen.
 #### Geplant:
-Es ist geplant, dass der Stundenplan des Benutzers automatisch ausgewählt wird, wenn man ihn aufruft. Außerdem ist es geplant, dass man den Stundenplan auch offline ansehen kann.
+Es ist geplant, dass der Stundenplan des Benutzers automatisch ausgewählt wird, wenn man ihn aufruft, dass man den Stundenplan auch offline ansehen kann, dass man zwischen einen Schüler- und Lehrer-Modus wechsel kann, dass man das Empfangen der Push-Nachrichten ausstellen kann, und dass es eine Anpassung für die Mensa gibt.
 
 ### 3. Schulausfälle:
 Sie werden zu http://www.vmz-niedersachsen.de/aktuell/schulausfall.php weitergeleitet. Hier können Sie die Schulausfälle in Niedersachen anschauen.
@@ -77,5 +77,6 @@ Sie werden zu http://gymharen-dev.github.io/Android-App/ weitergeleitet. Hier fi
 
 ## Kontakte:
 Sie können das Gymnasium Haren App Team über die E-mail Addresse gymharendev@gmail.com erreichen.
+Diese ist auch für das Melden von fehler und das Senden von Verbesserungsvorschläge gedacht.
 ### Trivial:
 Lange Zeit stand unter Kontakt als E-mail Addresse gymharen-dev@gmail.com, obwohl es gymharendev@gmail.com heißen müsste.
