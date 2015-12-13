@@ -12,12 +12,12 @@ Zum ausfahren des Menüs müssen Sie nach rechts wischen und zum verdecken nach 
 
 ## Die Menüpunkte:
 
-### 1. Vetretungsplan:
+### 1. Vertretungsplan:
 Sie werden bei vertikaler Bildschirmausrichtung zu http://www.nibis.ni.schule.de/~gymharen/verwaltung/vertretungsplan/Schueler/subst_001.htm und bei horizontaler Bildschirmausrichtung zu http://nibis.ni.schule.de/~gymharen/verwaltung/vertretungsplan/Schueler/f2/subst_001.htm weitergeleitet Hier können Sie den Vertretungsplan des Gymnasium Harens einsehen.
 #### Geplant:
 Es ist geplant, dass der Bentuzer automatisch benarichtigt wird, wenn seine Klasse im Vertretungsplan erwähnt wird.
 #### Trivial:
-Hier liegt ein Rechtschreibfehler vor. Es müsste eigentlich Vertretungsplan heißen, aber es steht Vertretungsplan.Wenn sie die Bildschirmausrichtung ändern, müssen Sie noch einmal auf Vertretungsplan im Menü drücken, damit die Seite aktualisiert wird.
+Wenn sie die Bildschirmausrichtung ändern, müssen Sie noch einmal auf Vertretungsplan im Menü drücken, damit die Seite aktualisiert wird.
 
 ### 2. Stundenplan:
 Sie werden zu http://nibis.ni.schule.de/~gymharen/verwaltung/stundenplan/Klassenplan/default.htm weitergeleitet. Hier können Sie die Stundepläne des Gymnasium Harens einsehen.
