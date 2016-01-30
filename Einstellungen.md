@@ -7,10 +7,21 @@ Dort können sie ihre Klasse eingeben, damit automatische ihr Stundenplan geöfn
 #2.Push-Nachrichten
 Hier können sie einstellen, ob sie Pushnachrichten empfangen wollen.
 
-#3.Verion
+#3.Version
 Hier können sie ihre version einsehen. Dies Punkt wurde in der Beta-2 hinzugefügt.
 
 #4. Anmeldeinformation
 
 ##4.1 Lehrer-Modus
 Hier können sie zum Lehrer-Modus wechseln, wodurch die Lehrerpläne anstatt der Schülerpläne aufgerufen wird.
+
+##4.2Benutzername
+Hier können sie den Bentuzernamen für die Stunden- und Vertretungspläne eingeben. Standardmäßig ist student eingegben.
+
+##4.3Passwort
+Hier können sie das Passwort für die Stunden- und Vertretungspläne eingeben.
+
+#5. entfernte Menüpunkte
+
+##5.1 Entwickler-tag
+Diese Einstellung gab es nur ind der Beta-1. Hier konnte man einen Entwickler-tag für die Push-Nachrichten einstellen.
