@@ -9,7 +9,7 @@ Gehen Sie auf https://github.com/GymHaren-Dev/Android-App/blob/master/app/app-re
 ## Bedienung:
 Wenn Sie gefragt werden, ob Sie den Empfang von Push-Nachrichten ak­zep­tie­ren, müssen Sie sich entscheiden, ob Sie diese empfangen wollen, um Information über die App und das Gymnasium Haren zu empfangen, oder nicht.
 Zum ausfahren des Menüs müssen Sie nach rechts wischen und zum verdecken nach links.
-Oben rechts gibt es jetzt die Einstellungen. Hier können alle wichtigen Einstellungen der Gymnasium Haren Schul-App festgelegt werden. Es kann sein das die App neu gestartet werden muss, damit alle Änderungen wirksam werden.
+Oben rechts gibt es jetzt die Einstellungen. Hier können alle wichtigen [Einstellungen](https://github.com/GymHaren-Dev/Android-App/wiki/Einstellungen) der Gymnasium Haren Schul-App festgelegt werden. Es kann sein das die App neu gestartet werden muss, damit alle Änderungen wirksam werden.
 
 ## Die Menüpunkte:
 
