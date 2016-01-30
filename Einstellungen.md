@@ -12,5 +12,5 @@ Hier können sie ihre version einsehen. Dies Punkt wurde in der Beta-2 hinzugef�
 
 #4. Anmeldeinformation
 
-#4.1 Lehrer-Modus
+##4.1 Lehrer-Modus
 Hier können sie zum Lehrer-Modus wechseln, wodurch die Lehrerpläne anstatt der Schülerpläne aufgerufen wird.
