@@ -96,5 +96,5 @@ Diese ist auch für das Melden von fehler und das Senden von Verbesserungsvorsch
 Lange Zeit stand unter Kontakt als E-mail Addresse gymharen-dev@gmail.com, obwohl es gymharendev@gmail.com heißen müsste.
 
 
-##Information zu dieser Wikiseite:
+##Information zu diesem Wiki:
 Nur den Programmieren der App ist es Möglich diese Seite zu veränderen. Diese Seite könnte veraltet, daher nicht auf den aktuellst Stand sein. Sie sehen oben wann diese Seite zuletzt bearbeitet wurde.
