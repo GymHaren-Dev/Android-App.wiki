@@ -15,8 +15,6 @@ Oben rechts gibt es jetzt die Einstellungen. Hier können alle wichtigen [Einste
 
 ### 1. Vertretungsplan:
 Sie werden bei vertikaler Bildschirmausrichtung zu http://www.nibis.ni.schule.de/~gymharen/verwaltung/vertretungsplan/Schueler/subst_001.htm und bei horizontaler Bildschirmausrichtung zu http://nibis.ni.schule.de/~gymharen/verwaltung/vertretungsplan/Schueler/f2/subst_001.htm weitergeleitet Hier können Sie den Vertretungsplan des Gymnasium Harens einsehen.
-#### Geplant:
-Es ist geplant, dass der Bentuzer automatisch benarichtigt wird, wenn seine Klasse im Vertretungsplan erwähnt wird.
 #### Trivial:
 Wenn sie die Bildschirmausrichtung ändern, müssen Sie noch einmal auf Vertretungsplan im Menü drücken, damit die Seite aktualisiert wird.
 
