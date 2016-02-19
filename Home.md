@@ -95,4 +95,4 @@ Lange Zeit stand unter Kontakt als E-mail Addresse gymharen-dev@gmail.com, obwoh
 
 
 ##Information zu diesem Wiki:
-Nur den Programmieren der App ist es Möglich diese Seite zu veränderen. Diese Seite könnte veraltet, daher nicht auf den aktuellst Stand sein. Sie sehen oben wann diese Seite zuletzt bearbeitet wurde.
+Nur den Programmieren der App ist es Möglich diese Seite zu veränderen. Diese Seite könnte veraltet, daher nicht auf den aktuellst Stand sein. Sie sehen oben, wann diese Seite zuletzt bearbeitet wurde.
