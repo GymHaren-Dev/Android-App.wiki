@@ -83,10 +83,10 @@ Sie werden zu http://www.nibis.ni.schule.de/~gymharen/Links/links.htm weitergele
 Sie werden zu http://gymharen-dev.github.io/Android-App/ weitergeleitet. Hier finden Sie Informationen über diese App.
 
 ## Push-Nachrichten:
-### globale Push-Nachrichten:
+### Globale Push-Nachrichten:
 Wenn man den Zugang zum Benutzer des Gymnasium Harens auf der Seite pushbots.com hat, kann man Push-Nachrichten an alle Benutzer, die dies erlauben, verschicken.
 
-### lokale Push-Nachrichten:
+### Lokale Push-Nachrichten:
 Wenn man eine Klasse eingeben hat, wird jede Stunde, falls die App aktiv ist(Sie kann auch im Hintergrund sein), überprüft, ob die eingebene Klasse im Vertrtungsplan drin vorkommt. Falls dies so ist wird eine Push-Nachricht an den Benutzer versendet. Die geschieht nur einmal pro Tag. Eine Einstellung zum Ausstellen dieser Funktion ist in der noch nicht veröfflichten Version Beta-3 geplant.
 
 ## Kontakte:
